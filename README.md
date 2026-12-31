@@ -17,7 +17,7 @@ A privacy-focused userscript that splits long text into numbered chunks optimize
 ## 🛠️ Installation
 
 1. Install a userscript manager like **Tampermonkey** or **Violentmonkey**.
-2. Download or copy the `.user.js` file from this repository.
+2. Download or copy the `duckai-text-splitter.user.js` file from this repository.
 3. Install the script through your manager.
 4. Visit [duck.ai](https://duck.ai) and look for the splitter icon in the chat input bar.
 
